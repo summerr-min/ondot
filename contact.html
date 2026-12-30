@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>무료 도입 상담 신청 | ONDOT 온닷</title>
+  <meta name="description" content="업종과 스태프 규모를 남기면 매장에 맞는 예약 세팅을 안내하는 온닷 도입 상담 신청 페이지. 포트폴리오 시연용입니다.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='7' fill='%232563EB'/%3E%3Cpath d='M7.5 14.5l4.2 4.2 7.3-8' fill='none' stroke='white' stroke-width='2.8'/%3E%3C/svg%3E">
+
+  <!-- 글꼴 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+
+  <!-- 스타일: 공통 먼저, 페이지별 나중 -->
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/pages.css">
+
+  <!-- 스크립트: jQuery → 공통 → 페이지별 순서 -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="js/common.js" defer></script>
+  <script src="js/pages.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <!-- [공통] 포트폴리오 바 -->
+  <nav class="portfolio-bar" aria-label="포트폴리오 페이지 바로가기">
+    <div class="container portfolio-bar-inner">
+      <p class="portfolio-label">PORTFOLIO PROJECT · B2B SaaS 멀티페이지 웹 &amp; 퍼블리싱 가이드 (ONDOT)</p>
+      <ul class="portfolio-links">
+        <li><a href="index.html">메인</a></li>
+        <li><a href="pricing.html">요금제<span class="link-extra">·계산기</span></a></li>
+        <li><a href="support.html">고객지원<span class="link-extra"> 게시판</span></a></li>
+        <li><a href="contact.html" aria-current="page">도입상담<span class="link-extra"> 폼</span></a></li>
+        <li><a class="is-guide" href="guide.html"><span class="link-extra">UI·퍼블리싱 </span>가이드</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- [공통] 2뎁스 헤더 -->
+  <header class="site-header">
+    <div class="container site-header-inner">
+      <a class="logo" href="index.html" aria-label="ONDOT 온닷 메인으로">
+        <svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#2563EB"/><path d="M7.5 14.5l4.2 4.2 7.3-8" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="21" cy="20" r="2" fill="#fff"/></svg>
+        ONDOT
+      </a>
+
+      <nav class="gnb" aria-label="주요 메뉴">
+        <ul class="gnb-list">
+          <li class="gnb-item">
+            <a class="gnb-link" href="index.html" aria-expanded="false" aria-controls="gnb-sub-1">서비스 소개</a>
+            <ul class="gnb-sub" id="gnb-sub-1">
+              <li><a href="index.html#features">핵심 기능</a></li>
+              <li><a href="index.html#use-cases">업종별 활용</a></li>
+              <li><a href="index.html#process">도입 절차</a></li>
+            </ul>
+          </li>
+          <li class="gnb-item">
+            <a class="gnb-link" href="pricing.html" aria-expanded="false" aria-controls="gnb-sub-2">요금 안내</a>
+            <ul class="gnb-sub" id="gnb-sub-2">
+              <li><a href="pricing.html#plans">플랜 안내</a></li>
+              <li><a href="pricing.html#calculator">맞춤 요금 계산기</a></li>
+              <li><a href="pricing.html#compare">기능 상세 비교</a></li>
+            </ul>
+          </li>
+          <li class="gnb-item">
+            <a class="gnb-link" href="support.html" aria-expanded="false" aria-controls="gnb-sub-3">고객지원</a>
+            <ul class="gnb-sub" id="gnb-sub-3">
+              <li><a href="support.html?cat=notice">공지·업데이트</a></li>
+              <li><a href="support.html#board">자주 묻는 질문</a></li>
+            </ul>
+          </li>
+          <li class="gnb-item">
+            <a class="gnb-link" href="contact.html" aria-current="page">도입 상담</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-guide-link" href="guide.html">퍼블리싱 가이드</a>
+        <a class="btn btn-primary btn-small" href="contact.html">무료 상담 신청</a>
+        <button type="button" class="btn-menu-toggle" aria-label="전체 메뉴 열기" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- [공통] 모바일 드로어 (1024px 이하) -->
+  <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="전체 메뉴">
+    <div class="drawer-head">
+      <a class="logo" href="index.html" aria-label="ONDOT 온닷 메인으로">
+        <svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#2563EB"/><path d="M7.5 14.5l4.2 4.2 7.3-8" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="21" cy="20" r="2" fill="#fff"/></svg>
+        ONDOT
+      </a>
+      <button type="button" class="btn-menu-close" aria-label="전체 메뉴 닫기">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </button>
+    </div>
+    <ul class="drawer-list">
+      <li>
+        <button type="button" class="drawer-depth1" aria-expanded="false" aria-controls="drawer-sub-1">서비스 소개<svg class="icon-arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7l5 5 5-5"/></svg></button>
+        <ul class="drawer-sub" id="drawer-sub-1">
+          <li><a href="index.html">서비스 소개 전체 보기</a></li>
+          <li><a href="index.html#features">핵심 기능</a></li>
+          <li><a href="index.html#use-cases">업종별 활용</a></li>
+          <li><a href="index.html#process">도입 절차</a></li>
+        </ul>
+      </li>
+      <li>
+        <button type="button" class="drawer-depth1" aria-expanded="false" aria-controls="drawer-sub-2">요금 안내<svg class="icon-arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7l5 5 5-5"/></svg></button>
+        <ul class="drawer-sub" id="drawer-sub-2">
+          <li><a href="pricing.html">요금 안내 전체 보기</a></li>
+          <li><a href="pricing.html#plans">플랜 안내</a></li>
+          <li><a href="pricing.html#calculator">맞춤 요금 계산기</a></li>
+          <li><a href="pricing.html#compare">기능 상세 비교</a></li>
+        </ul>
+      </li>
+      <li>
+        <button type="button" class="drawer-depth1" aria-expanded="false" aria-controls="drawer-sub-3">고객지원<svg class="icon-arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7l5 5 5-5"/></svg></button>
+        <ul class="drawer-sub" id="drawer-sub-3">
+          <li><a href="support.html">고객지원 전체 보기</a></li>
+          <li><a href="support.html?cat=notice">공지·업데이트</a></li>
+          <li><a href="support.html#board">자주 묻는 질문</a></li>
+        </ul>
+      </li>
+      <li><a class="drawer-depth1" href="contact.html">도입 상담</a></li>
+    </ul>
+    <div class="drawer-actions">
+      <a class="btn btn-primary" href="contact.html">무료 상담 신청</a>
+      <a class="btn btn-outline" href="guide.html">퍼블리싱 가이드</a>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+    <!-- [도입 상담] -->
+    <section class="contact">
+      <div class="container contact-inner">
+
+        <!-- 왼쪽: 상담 안내 -->
+        <div class="contact-guide">
+          <h1>우리 매장에 맞는 예약 세팅, 전문 매니저가 안내해 드립니다</h1>
+          <p class="section-lead">아래 항목을 남겨 주시면 업종별 추천 시간표 구조와 알림톡 템플릿 예시를 정리해 연락드립니다.</p>
+          <ol class="contact-steps">
+            <li>상담 신청서 접수</li>
+            <li>업종별 예약 화면 데모 안내</li>
+            <li>무료 체험 계정 세팅 지원</li>
+          </ol>
+          <dl class="contact-hours">
+            <dt>고객지원 운영시간</dt>
+            <dd>평일 10:00 ~ 18:00</dd>
+            <dd>점심시간 12:30 ~ 13:30 / 주말·공휴일 휴무</dd>
+          </dl>
+        </div>
+
+        <!-- 오른쪽: 상담 신청 폼 -->
+        <form class="contact-form" id="contact-form" novalidate>
+          <p class="form-guide"><span class="req" aria-hidden="true">*</span> 표시는 필수 입력입니다.</p>
+
+          <div class="field">
+            <label class="field-label" for="shop-name">매장/상호명<span class="req">*<span class="sr-only">필수 입력</span></span></label>
+            <input class="input" type="text" id="shop-name" name="shop-name" placeholder="예: 성수 스튜디오 온" autocomplete="organization" aria-required="true" aria-describedby="err-shop-name">
+            <p class="field-error" id="err-shop-name" role="alert" hidden>매장 또는 상호명을 2자 이상 입력해 주세요.</p>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="shop-category">매장 업종<span class="req">*<span class="sr-only">필수 입력</span></span></label>
+            <select class="input" id="shop-category" name="shop-category" aria-required="true" aria-describedby="err-shop-category">
+              <option value="">업종을 선택해 주세요</option>
+              <option value="salon">헤어·네일·뷰티 살롱</option>
+              <option value="craft">원데이 클래스·공방</option>
+              <option value="pilates">필라테스·요가·PT 스튜디오</option>
+              <option value="photo">사진관·렌탈 스튜디오</option>
+              <option value="etc">기타 예약제 매장</option>
+            </select>
+            <p class="field-error" id="err-shop-category" role="alert" hidden>운영 중인 매장 업종을 선택해 주세요.</p>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="shop-plan">관심 요금 플랜<span class="optional">선택</span></label>
+            <select class="input" id="shop-plan" name="shop-plan">
+              <option value="">아직 잘 모르겠어요 (상담 후 결정)</option>
+              <option value="starter">Starter (무료 시작)</option>
+              <option value="growth">Growth (월 23,200원~)</option>
+              <option value="pro">Pro (월 47,200원~)</option>
+            </select>
+          </div>
+
+          <fieldset class="field">
+            <legend class="field-label">스태프 규모<span class="req">*<span class="sr-only">필수 입력</span></span></legend>
+            <div class="choice-list">
+              <label class="choice"><input type="radio" name="shop-staff" value="1" checked><span>1인 운영</span></label>
+              <label class="choice"><input type="radio" name="shop-staff" value="5"><span>2~5명</span></label>
+              <label class="choice"><input type="radio" name="shop-staff" value="6"><span>6명 이상·다지점</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label class="field-label" for="user-name">담당자 성함<span class="req">*<span class="sr-only">필수 입력</span></span></label>
+            <input class="input" type="text" id="user-name" name="user-name" placeholder="예: 김민하" autocomplete="name" aria-required="true" aria-describedby="err-user-name">
+            <p class="field-error" id="err-user-name" role="alert" hidden>담당자 성함을 입력해 주세요.</p>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="user-phone">휴대폰 번호<span class="req">*<span class="sr-only">필수 입력</span></span></label>
+            <input class="input" type="tel" id="user-phone" name="user-phone" placeholder="010-1234-5678" autocomplete="tel" aria-required="true" aria-describedby="err-user-phone">
+            <p class="field-error" id="err-user-phone" role="alert" hidden>연락 가능한 휴대폰 번호를 정확히 입력해 주세요. (예: 010-1234-5678)</p>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="user-email">이메일 주소<span class="req">*<span class="sr-only">필수 입력</span></span></label>
+            <input class="input" type="email" id="user-email" name="user-email" placeholder="example@ondot.kr" autocomplete="email" aria-required="true" aria-describedby="err-user-email">
+            <p class="field-error" id="err-user-email" role="alert" hidden>답변 자료를 받으실 이메일 주소를 확인해 주세요.</p>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="user-memo">현재 예약 운영 방식 및 문의사항<span class="optional">선택</span></label>
+            <textarea class="input" id="user-memo" name="user-memo" maxlength="500" aria-describedby="memo-count"></textarea>
+            <p class="memo-count" id="memo-count">0 / 500자</p>
+          </div>
+
+          <!-- 개인정보 동의 -->
+          <div class="field">
+            <div class="agree-row">
+              <label class="agree-label">
+                <input type="checkbox" id="agree-privacy" name="agree-privacy" aria-required="true" aria-describedby="err-agree-privacy">
+                <span>개인정보 수집 및 이용 동의<span class="req">*<span class="sr-only">필수 입력</span></span></span>
+              </label>
+              <button type="button" class="btn-text js-accordion-btn" aria-expanded="false" aria-controls="privacy-panel">약관 내용 보기</button>
+            </div>
+            <p class="field-error" id="err-agree-privacy" role="alert" hidden>상담 접수를 위해 개인정보 수집 및 이용에 동의해 주세요.</p>
+            <div class="accordion-panel" id="privacy-panel">
+              <dl class="privacy-list">
+                <div><dt>수집 항목</dt><dd>상호, 성함, 연락처, 이메일</dd></div>
+                <div><dt>수집 목적</dt><dd>도입 상담 안내</dd></div>
+                <div><dt>보유 기간</dt><dd>상담 완료 후 3개월 내 파기</dd></div>
+              </dl>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary contact-submit" id="contact-submit">무료 도입 상담 신청하기</button>
+          <p class="form-notice">시연용 화면이라 입력한 내용은 저장되지 않습니다.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- [공통] 푸터 -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="logo">
+            <svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#2563EB"/><path d="M7.5 14.5l4.2 4.2 7.3-8" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="21" cy="20" r="2" fill="#fff"/></svg>
+            ONDOT
+          </p>
+          <p>ONDOT(온닷), 소규모 예약제 매장을 위한 간편 예약·알림톡 솔루션</p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="index.html">서비스 소개</a></li>
+          <li><a href="pricing.html">요금 안내</a></li>
+          <li><a href="support.html">고객지원</a></li>
+          <li><a href="contact.html">무료 도입 상담</a></li>
+          <li><a href="guide.html">공통 UI·퍼블리싱 가이드</a></li>
+        </ul>
+      </div>
+
+      <!-- 가상 프로젝트 고지와 작업 구분 -->
+      <div class="credit-box">
+        <p>온닷(ONDOT)은 포트폴리오를 위해 기획·제작한 가상 B2B SaaS 브랜드입니다. 요금제 및 상담 신청 기능은 화면 시연용이며 실제 결제나 서버 저장이 이루어지지 않습니다.</p>
+        <dl class="credit-list">
+          <div><dt>AI 활용</dt><dd>서비스 기획·문구 초안 및 공간 원천 이미지 3종 생성: Gemini / 다중 페이지 HTML·CSS·JS 초안: Claude Code</dd></div>
+          <div><dt>직접 작업</dt><dd>코드 검토, 주석 정리, GitHub Pages 배포</dd></div>
+        </dl>
+      </div>
+    </div>
+  </footer>
+
+  <!-- [도입 상담] 접수 확인 팝업 -->
+  <dialog class="modal" id="contact-modal" aria-labelledby="contact-modal-title">
+    <h2 class="modal-title" id="contact-modal-title">상담 신청 내용을 확인해 주세요</h2>
+    <dl class="modal-list">
+      <div><dt>상호명</dt><dd id="sum-shop"></dd></div>
+      <div><dt>업종</dt><dd id="sum-category"></dd></div>
+      <div><dt>담당자</dt><dd id="sum-name"></dd></div>
+      <div><dt>연락처</dt><dd id="sum-phone"></dd></div>
+      <div><dt>관심 플랜</dt><dd id="sum-plan"></dd></div>
+    </dl>
+    <p class="modal-note">본 화면은 포트폴리오용 시연 페이지로 입력하신 정보가 외부 서버로 전송되거나 저장되지 않습니다.</p>
+    <div class="modal-buttons">
+      <button type="button" class="btn btn-outline" id="modal-reset">새로 작성하기</button>
+      <button type="button" class="btn btn-primary" id="modal-close">닫기</button>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>고객지원 | ONDOT 온닷</title>
+  <meta name="description" content="온닷 공지·업데이트와 요금, 알림톡, 예약 설정에 관해 자주 묻는 질문을 검색해 보세요.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='7' fill='%232563EB'/%3E%3Cpath d='M7.5 14.5l4.2 4.2 7.3-8' fill='none' stroke='white' stroke-width='2.8'/%3E%3C/svg%3E">
+
+  <!-- 글꼴 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+
+  <!-- 스타일: 공통 먼저, 페이지별 나중 -->
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/pages.css">
+
+  <!-- 스크립트: jQuery → 공통 → 페이지별 순서 -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="js/common.js" defer></script>
+  <script src="js/pages.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <!-- [공통] 포트폴리오 바 -->
+  <nav class="portfolio-bar" aria-label="포트폴리오 페이지 바로가기">
+    <div class="container portfolio-bar-inner">
+      <p class="portfolio-label">PORTFOLIO PROJECT · B2B SaaS 멀티페이지 웹 &amp; 퍼블리싱 가이드 (ONDOT)</p>
+      <ul class="portfolio-links">
+        <li><a href="index.html">메인</a></li>
+        <li><a href="pricing.html">요금제<span class="link-extra">·계산기</span></a></li>
+        <li><a href="support.html" aria-current="page">고객지원<span class="link-extra"> 게시판</span></a></li>
+        <li><a href="contact.html">도입상담<span class="link-extra"> 폼</span></a></li>
+        <li><a class="is-guide" href="guide.html"><span class="link-extra">UI·퍼블리싱 </span>가이드</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- [공통] 2뎁스 헤더 -->
+  <header class="site-header">
+    <div class="container site-header-inner">
+      <a class="logo" href="index.html" aria-label="ONDOT 온닷 메인으로">
+        <svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#2563EB"/><path d="M7.5 14.5l4.2 4.2 7.3-8" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="21" cy="20" r="2" fill="#fff"/></svg>
+        ONDOT
+      </a>
+
+      <nav class="gnb" aria-label="주요 메뉴">
+        <ul class="gnb-list">
+          <li class="gnb-item">
+            <a class="gnb-link" href="index.html" aria-expanded="false" aria-controls="gnb-sub-1">서비스 소개</a>
+            <ul class="gnb-sub" id="gnb-sub-1">
+              <li><a href="index.html#features">핵심 기능</a></li>
+              <li><a href="index.html#use-cases">업종별 활용</a></li>
+              <li><a href="index.html#process">도입 절차</a></li>
+            </ul>
+          </li>
+          <li class="gnb-item">
+            <a class="gnb-link" href="pricing.html" aria-expanded="false" aria-controls="gnb-sub-2">요금 안내</a>
+            <ul class="gnb-sub" id="gnb-sub-2">
+              <li><a href="pricing.html#plans">플랜 안내</a></li>
+              <li><a href="pricing.html#calculator">맞춤 요금 계산기</a></li>
+              <li><a href="pricing.html#compare">기능 상세 비교</a></li>
+            </ul>
+          </li>
+          <li class="gnb-item">
+            <a class="gnb-link" href="support.html" aria-current="page" aria-expanded="false" aria-controls="gnb-sub-3">고객지원</a>
+            <ul class="gnb-sub" id="gnb-sub-3">
+              <li><a href="support.html?cat=notice">공지·업데이트</a></li>
+              <li><a href="support.html#board">자주 묻는 질문</a></li>
+            </ul>
+          </li>
+          <li class="gnb-item">
+            <a class="gnb-link" href="contact.html">도입 상담</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-guide-link" href="guide.html">퍼블리싱 가이드</a>
+        <a class="btn btn-primary btn-small" href="contact.html">무료 상담 신청</a>
+        <button type="button" class="btn-menu-toggle" aria-label="전체 메뉴 열기" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- [공통] 모바일 드로어 (1024px 이하) -->
+  <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="전체 메뉴">
+    <div class="drawer-head">
+      <a class="logo" href="index.html" aria-label="ONDOT 온닷 메인으로">
+        <svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#2563EB"/><path d="M7.5 14.5l4.2 4.2 7.3-8" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="21" cy="20" r="2" fill="#fff"/></svg>
+        ONDOT
+      </a>
+      <button type="button" class="btn-menu-close" aria-label="전체 메뉴 닫기">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </button>
+    </div>
+    <ul class="drawer-list">
+      <li>
+        <button type="button" class="drawer-depth1" aria-expanded="false" aria-controls="drawer-sub-1">서비스 소개<svg class="icon-arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7l5 5 5-5"/></svg></button>
+        <ul class="drawer-sub" id="drawer-sub-1">
+          <li><a href="index.html">서비스 소개 전체 보기</a></li>
+          <li><a href="index.html#features">핵심 기능</a></li>
+          <li><a href="index.html#use-cases">업종별 활용</a></li>
+          <li><a href="index.html#process">도입 절차</a></li>
+        </ul>
+      </li>
+      <li>
+        <button type="button" class="drawer-depth1" aria-expanded="false" aria-controls="drawer-sub-2">요금 안내<svg class="icon-arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7l5 5 5-5"/></svg></button>
+        <ul class="drawer-sub" id="drawer-sub-2">
+          <li><a href="pricing.html">요금 안내 전체 보기</a></li>
+          <li><a href="pricing.html#plans">플랜 안내</a></li>
+          <li><a href="pricing.html#calculator">맞춤 요금 계산기</a></li>
+          <li><a href="pricing.html#compare">기능 상세 비교</a></li>
+        </ul>
+      </li>
+      <li>
+        <button type="button" class="drawer-depth1" aria-expanded="false" aria-controls="drawer-sub-3">고객지원<svg class="icon-arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7l5 5 5-5"/></svg></button>
+        <ul class="drawer-sub" id="drawer-sub-3">
+          <li><a href="support.html">고객지원 전체 보기</a></li>
+          <li><a href="support.html?cat=notice">공지·업데이트</a></li>
+          <li><a href="support.html#board">자주 묻는 질문</a></li>
+        </ul>
+      </li>
+      <li><a class="drawer-depth1" href="contact.html">도입 상담</a></li>
+    </ul>
+    <div class="drawer-actions">
+      <a class="btn btn-primary" href="contact.html">무료 상담 신청</a>
+      <a class="btn btn-outline" href="guide.html">퍼블리싱 가이드</a>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+    <!-- [고객지원] 검색과 분류 -->
+    <section class="page-head support-head">
+      <div class="container">
+        <h1>도입 전 궁금한 점과 운영 가이드를 확인하세요</h1>
+        <div class="search-box">
+          <label for="board-search" class="sr-only">공지 및 질문 검색</label>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+          <input class="input" type="text" id="board-search" placeholder="검색어를 입력해 보세요 (예: 알림톡, 예약금, 환불, 회원가입)" autocomplete="off">
+          <button type="button" id="board-search-clear" aria-label="검색어 지우기" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- [고객지원] 게시판 -->
+    <section class="support-board" id="board">
+      <div class="container">
+        <div class="board-tools">
+          <div class="filter-list" role="group" aria-label="분류 선택">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">전체</button>
+            <button type="button" class="filter-btn" data-filter="notice" aria-pressed="false">공지·업데이트</button>
+            <button type="button" class="filter-btn" data-filter="billing" aria-pressed="false">도입·요금</button>
+            <button type="button" class="filter-btn" data-filter="setting" aria-pressed="false">알림톡·예약 설정</button>
+          </div>
+          <p class="board-status" id="board-status" aria-live="polite">총 8건의 안내 항목이 있습니다.</p>
+        </div>
+
+        <ul class="board-list">
+          <li class="board-item" data-category="notice">
+            <h2>
+              <button type="button" class="accordion-btn js-accordion-btn" aria-expanded="false" aria-controls="board-panel-1">
+                <span class="board-category">공지·업데이트</span>
+                <span class="board-title">원데이 클래스·공방용 '동반 인원 선택' 옵션이 추가되었습니다.<span class="board-date">2026.12.15</span></span>
+                <svg class="icon-arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7l5 5 5-5"/></svg>
+              </button>
+            </h2>
+            <div class="accordion-panel board-panel" id="board-panel-1">
+              <p>1명이 예약할 때 동반 참석 인원(최대 4인)을 함께 선택해 잔여 좌석에서 즉시 차감하는 기능이 Growth·Pro 플랜에 반영되었습니다.</p>
+            </div>
+          </li>
+          <li class="board-item" data-category="notice">
+            <h2>
+              <button type="button" class="accordion-btn js-accordion-btn" aria-expanded="false" aria-controls="board-panel-2">
+                <span class="board-category">공지·업데이트</span>
+                <span class="board-title">카카오 알림톡 발신 프로필 연결 가이드 안내<span class="board-date">2026.11.28</span></span>
+                <svg class="icon-arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7l5 5 5-5"/></svg>
+              </button>
+            </h2>
+            <div class="accordion-panel board-panel" id="board-panel-2">
+              <p>매장 명의의 카카오톡 채널이 있으면 관리자 화면에서 사업자 인증 후 발신 프로필로 연결할 수 있으며, 채널이 아직 없는 신규 매장은 온닷 공용 예약 안내 채널로 당일 바로 발송을 시작할 수 있습니다.</p>
+            </div>
+          </li>
+          <li class="board-item" data-category="billing">
+            <h2>
+              <button type="button" class="accordion-btn js-accordion-btn" aria-expanded="false" aria-controls="board-panel-3">
+                <span class="board-category">도입·요금</span>
+                <span class="board-title">무료 플랜(Starter)을 쓰다가 유료 플랜으로 바꾸면 기존 예약 내역이 유지되나요?</span>
+                <svg class="icon-arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7l5 5 5-5"/></svg>
+              </button>
+            </h2>
+            <div class="accordion-panel board-panel" id="board-panel-3">
+              <p>네, 기존에 접수된 예약 일정과 고객 정보는 그대로 유지되며 플랜 변경 즉시 스태프 추가와 알림톡 한도 확장이 적용됩니다.</p>
+            </div>
+          </li>
+          <li class="board-item" data-category="billing">
+            <h2>
+              <button type="button" class="accordion-btn js-accordion-btn" aria-expanded="false" aria-controls="board-panel-4">
+                <span class="board-category">도입·요금</span>
+                <span class="board-title">연간 결제 후 중도에 해지하면 환불 규정은 어떻게 되나요?</span>
+                <svg class="icon-arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7l5 5 5-5"/></svg>
+              </button>
+            </h2>
+            <div class="accordion-panel board-panel" id="board-panel-4">
+              <p>별도 위약금은 없으며, 사용하신 개월 수만큼 월간 정가 기준으로 정산한 뒤 남은 잔액을 결제 수단으로 환불해 드립니다.</p>
+            </div>
+          </li>
+          <li class="board-item" data-category="billing">
+            <h2>
+              <button type="button" class="accordion-btn js-accordion-btn" aria-expanded="false" aria-controls="board-panel-5">
+                <span class="board-category">도입·요금</span>
+                <span class="board-title">기본 제공되는 무료 알림톡 건수를 다 쓰면 발송이 중단되나요?</span>
+                <svg class="icon-arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7l5 5 5-5"/></svg>
+              </button>
+            </h2>
+            <div class="accordion-panel board-panel" id="board-panel-5">
+              <p>Growth·Pro 플랜은 무료 포함 건수를 초과하더라도 발송이 끊기지 않고 다음 달 정기 결제일에 초과 건수(30원/15원)만큼만 합산 청구됩니다. 원치 않으실 경우 월 상한선을 미리 지정할 수 있습니다. Starter 플랜은 월 100건까지만 발송됩니다.</p>
+            </div>
+          </li>
+          <li class="board-item" data-category="setting">
+            <h2>
+              <button type="button" class="accordion-btn js-accordion-btn" aria-expanded="false" aria-controls="board-panel-6">
+                <span class="board-category">알림톡·예약 설정</span>
+                <span class="board-title">고객이 예약하려면 별도 앱을 설치하거나 회원가입을 해야 하나요?</span>
+                <svg class="icon-arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7l5 5 5-5"/></svg>
+              </button>
+            </h2>
+            <div class="accordion-panel board-panel" id="board-panel-6">
+              <p>아닙니다. 고객은 인스타그램이나 네이버 플레이스에 걸린 웹 링크를 눌러 성함과 휴대폰 번호만 입력하면 30초 안에 예약을 마칠 수 있습니다.</p>
+            </div>
+          </li>
+          <li class="board-item" data-category="setting">
+            <h2>
+              <button type="button" class="accordion-btn js-accordion-btn" aria-expanded="false" aria-controls="board-panel-7">
+                <span class="board-category">알림톡·예약 설정</span>
+                <span class="board-title">노쇼 방지를 위해 예약금(선입금)을 직접 받고 싶은데 연동되나요?</span>
+                <svg class="icon-arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7l5 5 5-5"/></svg>
+              </button>
+            </h2>
+            <div class="accordion-panel board-panel" id="board-panel-7">
+              <p>온닷이 결제 수수료를 떼는 자체 PG 결제를 강제하지 않고, 예약 접수 직후 사장님 계좌번호와 입금 기한(예: 2시간 이내 미입금 시 자동 취소 안내)을 알림톡으로 자동 발송해 수수료 부담 없이 예약금을 운영할 수 있습니다. Growth·Pro 플랜에서 제공합니다.</p>
+            </div>
+          </li>
+          <li class="board-item" data-category="setting">
+            <h2>
+              <button type="button" class="accordion-btn js-accordion-btn" aria-expanded="false" aria-controls="board-panel-8">
+                <span class="board-category">알림톡·예약 설정</span>
+                <span class="board-title">시술 뒤에 정리하고 준비하는 시간도 비워 둘 수 있나요?</span>
+                <svg class="icon-arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7l5 5 5-5"/></svg>
+              </button>
+            </h2>
+            <div class="accordion-panel board-panel" id="board-panel-8">
+              <p>메뉴별로 시술·수업 시간 외에 10분~60분의 '준비 버퍼 타임'을 지정할 수 있어, 앞 손님이 끝난 직후 숨 돌릴 틈 없이 다음 예약이 붙는 일을 막아 줍니다.</p>
+            </div>
+          </li>
+        </ul>
+
+        <p class="board-empty" id="board-empty" hidden>입력하신 검색어와 일치하는 항목이 없습니다. 다른 키워드로 검색하거나 '전체' 카테고리를 눌러 보세요.</p>
+
+        <p class="board-more">찾는 내용이 없다면 <a href="contact.html">도입 상담</a>에 남겨 주세요.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- [공통] 푸터 -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="logo">
+            <svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#2563EB"/><path d="M7.5 14.5l4.2 4.2 7.3-8" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="21" cy="20" r="2" fill="#fff"/></svg>
+            ONDOT
+          </p>
+          <p>ONDOT(온닷), 소규모 예약제 매장을 위한 간편 예약·알림톡 솔루션</p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="index.html">서비스 소개</a></li>
+          <li><a href="pricing.html">요금 안내</a></li>
+          <li><a href="support.html">고객지원</a></li>
+          <li><a href="contact.html">무료 도입 상담</a></li>
+          <li><a href="guide.html">공통 UI·퍼블리싱 가이드</a></li>
+        </ul>
+      </div>
+
+      <!-- 가상 프로젝트 고지와 작업 구분 -->
+      <div class="credit-box">
+        <p>온닷(ONDOT)은 포트폴리오를 위해 기획·제작한 가상 B2B SaaS 브랜드입니다. 요금제 및 상담 신청 기능은 화면 시연용이며 실제 결제나 서버 저장이 이루어지지 않습니다.</p>
+        <dl class="credit-list">
+          <div><dt>AI 활용</dt><dd>서비스 기획·문구 초안 및 공간 원천 이미지 3종 생성: Gemini / 다중 페이지 HTML·CSS·JS 초안: Claude Code</dd></div>
+          <div><dt>직접 작업</dt><dd>코드 검토, 주석 정리, GitHub Pages 배포</dd></div>
+        </dl>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

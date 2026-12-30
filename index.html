@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ONDOT 온닷 | 소규모 매장 예약·알림톡 솔루션</title>
+  <meta name="description" content="약속된 시간에 빈틈없이, 소규모 매장을 위한 간편 예약·알림톡 솔루션 온닷. 포트폴리오용 가상 브랜드입니다.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='7' fill='%232563EB'/%3E%3Cpath d='M7.5 14.5l4.2 4.2 7.3-8' fill='none' stroke='white' stroke-width='2.8'/%3E%3C/svg%3E">
+
+  <!-- 글꼴 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+
+  <!-- 스타일: 공통 먼저, 페이지별 나중 -->
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/pages.css">
+
+  <!-- 스크립트: jQuery → 공통 → 페이지별 순서 -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+  <script src="js/common.js" defer></script>
+  <script src="js/pages.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <!-- [공통] 포트폴리오 바 -->
+  <nav class="portfolio-bar" aria-label="포트폴리오 페이지 바로가기">
+    <div class="container portfolio-bar-inner">
+      <p class="portfolio-label">PORTFOLIO PROJECT · B2B SaaS 멀티페이지 웹 &amp; 퍼블리싱 가이드 (ONDOT)</p>
+      <ul class="portfolio-links">
+        <li><a href="index.html" aria-current="page">메인</a></li>
+        <li><a href="pricing.html">요금제<span class="link-extra">·계산기</span></a></li>
+        <li><a href="support.html">고객지원<span class="link-extra"> 게시판</span></a></li>
+        <li><a href="contact.html">도입상담<span class="link-extra"> 폼</span></a></li>
+        <li><a class="is-guide" href="guide.html"><span class="link-extra">UI·퍼블리싱 </span>가이드</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- [공통] 2뎁스 헤더 -->
+  <header class="site-header">
+    <div class="container site-header-inner">
+      <a class="logo" href="index.html" aria-label="ONDOT 온닷 메인으로">
+        <svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#2563EB"/><path d="M7.5 14.5l4.2 4.2 7.3-8" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="21" cy="20" r="2" fill="#fff"/></svg>
+        ONDOT
+      </a>
+
+      <nav class="gnb" aria-label="주요 메뉴">
+        <ul class="gnb-list">
+          <li class="gnb-item">
+            <a class="gnb-link" href="index.html" aria-current="page" aria-expanded="false" aria-controls="gnb-sub-1">서비스 소개</a>
+            <ul class="gnb-sub" id="gnb-sub-1">
+              <li><a href="index.html#features">핵심 기능</a></li>
+              <li><a href="index.html#use-cases">업종별 활용</a></li>
+              <li><a href="index.html#process">도입 절차</a></li>
+            </ul>
+          </li>
+          <li class="gnb-item">
+            <a class="gnb-link" href="pricing.html" aria-expanded="false" aria-controls="gnb-sub-2">요금 안내</a>
+            <ul class="gnb-sub" id="gnb-sub-2">
+              <li><a href="pricing.html#plans">플랜 안내</a></li>
+              <li><a href="pricing.html#calculator">맞춤 요금 계산기</a></li>
+              <li><a href="pricing.html#compare">기능 상세 비교</a></li>
+            </ul>
+          </li>
+          <li class="gnb-item">
+            <a class="gnb-link" href="support.html" aria-expanded="false" aria-controls="gnb-sub-3">고객지원</a>
+            <ul class="gnb-sub" id="gnb-sub-3">
+              <li><a href="support.html?cat=notice">공지·업데이트</a></li>
+              <li><a href="support.html#board">자주 묻는 질문</a></li>
+            </ul>
+          </li>
+          <li class="gnb-item">
+            <a class="gnb-link" href="contact.html">도입 상담</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-guide-link" href="guide.html">퍼블리싱 가이드</a>
+        <a class="btn btn-primary btn-small" href="contact.html">무료 상담 신청</a>
+        <button type="button" class="btn-menu-toggle" aria-label="전체 메뉴 열기" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- [공통] 모바일 드로어 (1024px 이하) -->
+  <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="전체 메뉴">
+    <div class="drawer-head">
+      <a class="logo" href="index.html" aria-label="ONDOT 온닷 메인으로">
+        <svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#2563EB"/><path d="M7.5 14.5l4.2 4.2 7.3-8" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="21" cy="20" r="2" fill="#fff"/></svg>
+        ONDOT
+      </a>
+      <button type="button" class="btn-menu-close" aria-label="전체 메뉴 닫기">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+      </button>
+    </div>
+    <ul class="drawer-list">
+      <li>
+        <button type="button" class="drawer-depth1" aria-expanded="false" aria-controls="drawer-sub-1">서비스 소개<svg class="icon-arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7l5 5 5-5"/></svg></button>
+        <ul class="drawer-sub" id="drawer-sub-1">
+          <li><a href="index.html">서비스 소개 전체 보기</a></li>
+          <li><a href="index.html#features">핵심 기능</a></li>
+          <li><a href="index.html#use-cases">업종별 활용</a></li>
+          <li><a href="index.html#process">도입 절차</a></li>
+        </ul>
+      </li>
+      <li>
+        <button type="button" class="drawer-depth1" aria-expanded="false" aria-controls="drawer-sub-2">요금 안내<svg class="icon-arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7l5 5 5-5"/></svg></button>
+        <ul class="drawer-sub" id="drawer-sub-2">
+          <li><a href="pricing.html">요금 안내 전체 보기</a></li>
+          <li><a href="pricing.html#plans">플랜 안내</a></li>
+          <li><a href="pricing.html#calculator">맞춤 요금 계산기</a></li>
+          <li><a href="pricing.html#compare">기능 상세 비교</a></li>
+        </ul>
+      </li>
+      <li>
+        <button type="button" class="drawer-depth1" aria-expanded="false" aria-controls="drawer-sub-3">고객지원<svg class="icon-arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7l5 5 5-5"/></svg></button>
+        <ul class="drawer-sub" id="drawer-sub-3">
+          <li><a href="support.html">고객지원 전체 보기</a></li>
+          <li><a href="support.html?cat=notice">공지·업데이트</a></li>
+          <li><a href="support.html#board">자주 묻는 질문</a></li>
+        </ul>
+      </li>
+      <li><a class="drawer-depth1" href="contact.html">도입 상담</a></li>
+    </ul>
+    <div class="drawer-actions">
+      <a class="btn btn-primary" href="contact.html">무료 상담 신청</a>
+      <a class="btn btn-outline" href="guide.html">퍼블리싱 가이드</a>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+    <!-- [메인] 히어로 -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-copy">
+          <p class="hero-tag">예약제 매장 전용 SaaS · 초기 설치비 0원</p>
+          <h1>시술 중 걸려오는 예약 전화,<br>당일 연락 없는 빈자리까지<br><span class="hero-mark">온닷 하나로 정리하세요</span></h1>
+          <p class="hero-lead">복잡한 앱 설치 없이 매장 전용 예약 링크 하나로 24시간 예약을 받고, 방문 하루 전 카카오 알림톡 리마인드로 노쇼 걱정을 덜어 드립니다.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="contact.html">무료 도입 상담 신청</a>
+            <a class="btn btn-outline" href="pricing.html#calculator">우리 매장 요금 계산하기</a>
+          </div>
+          <ul class="check-list hero-policy">
+            <li>월 50건까지 평생 무료 플랜</li>
+            <li>약정·위약금 없는 월 구독</li>
+            <li>스태프별 시간표 자동 분리</li>
+          </ul>
+        </div>
+
+        <!-- 예약 화면 목업 -->
+        <div class="hero-ui-stage" role="group" aria-label="온닷 예약 화면 예시">
+          <img class="hero-photo" src="images/space-salon-wide.jpg" width="2000" height="1042" alt="">
+          <div class="board-card">
+            <div class="board-card-head">
+              <p><strong>성수 스튜디오 온</strong><span>12월 29일 (화) 예약 현황</span></p>
+              <span class="badge badge-blue">8건 확정</span>
+            </div>
+            <ul class="slot-list">
+              <li>
+                <span class="slot-time">11:00</span>
+                <p class="slot-info"><strong>김서연 고객</strong><span>커트 + 뿌리 염색</span></p>
+                <span class="badge badge-blue">방문 확정</span>
+              </li>
+              <li>
+                <span class="slot-time">14:00</span>
+                <p class="slot-info"><strong>박지훈 고객</strong><span>디자인 커트 + 다운펌</span></p>
+                <span class="badge badge-green">리마인드 발송됨</span>
+              </li>
+              <li>
+                <span class="slot-time">16:30</span>
+                <p class="slot-info"><strong>이수민 고객</strong><span>레이어드 펌 + 클리닉</span></p>
+                <span class="badge badge-slate">하루 전 알림 예정</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="talk-card">
+            <p class="talk-head"><strong>알림톡 도착</strong><span>ONDOT 예약안내</span></p>
+            <div class="talk-body">
+              <p class="talk-title">[성수 스튜디오 온] 내일 방문 예약을 확인해 주세요</p>
+              <dl class="talk-info">
+                <div><dt>예약일시</dt><dd>12월 29일(화) 오후 2:00</dd></div>
+                <div><dt>예약메뉴</dt><dd>디자인 커트 + 다운펌 (박민지 원장)</dd></div>
+                <div><dt>안내사항</dt><dd>일정 변경은 방문 3시간 전까지 아래 버튼에서 가능합니다.</dd></div>
+              </dl>
+              <p class="talk-buttons"><span>일정 변경·취소</span><span>방문 확정하기</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- [메인] 매장 운영 고민 -->
+    <section class="section section-cool" id="problems">
+      <div class="container">
+        <h2 class="section-title">예약 채널이 흩어져 있을수록 사장님의 손과 머리는 바빠집니다</h2>
+        <ul class="problem-list">
+          <li class="problem-row">
+            <h3>시술·수업 중 끊기는 집중력</h3>
+            <p class="problem-before">손님 머리를 만지거나 수업 도중 울리는 DM과 전화, 늦게 답하면 다른 매장으로 이탈합니다.</p>
+            <p class="problem-after"><strong>온닷 적용 후</strong>인스타그램 프로필 링크 하나로 고객이 빈 시간대를 보고 스스로 예약합니다.</p>
+          </li>
+          <li class="problem-row">
+            <h3>수기 장부와 이중 예약 실수</h3>
+            <p class="problem-before">카톡, 문자, 네이버 메모를 따로 적어 두다 같은 시간에 두 팀을 받는 아찔한 실수가 생깁니다.</p>
+            <p class="problem-after"><strong>온닷 적용 후</strong>메뉴별 소요 시간과 담당자 휴무일을 반영해 가능한 시간만 자동으로 열어 둡니다.</p>
+          </li>
+          <li class="problem-row">
+            <h3>연락 없이 비어 버리는 당일 노쇼</h3>
+            <p class="problem-before">미리 확인 문자를 일일이 보내기 번거로워 깜빡하면 당일 빈 시간 손해로 이어집니다.</p>
+            <p class="problem-after"><strong>온닷 적용 후</strong>예약 즉시 확정 알림톡, 방문 하루 전 리마인드가 자동으로 발송됩니다. Growth부터는 2시간 전에도 한 번 더 보냅니다.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- [메인] 핵심 기능 -->
+    <section class="section" id="features">
+      <div class="container">
+        <h2 class="section-title">예약 받기, 알림 보내기, 고객 메모까지 한 화면에서</h2>
+
+        <div class="feature-grid">
+          <article class="feature feature-main">
+            <svg class="feature-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="8" y="3" width="16" height="26" rx="3"/><path d="M12 11h8M12 16h8M14 25h4"/></svg>
+            <h3>3분 완성 모바일 예약 페이지</h3>
+            <p>시술·수업별 소요 시간, 준비 시간(버퍼 타임 10~60분), 담당 스태프만 등록하면 매장 전용 예약 주소가 즉시 만들어집니다.</p>
+            <div class="mini-booking">
+              <p class="mini-title">디자인 커트 <span>60분 + 정리 15분</span></p>
+              <ul class="mini-times">
+                <li class="is-closed"><span class="sr-only">마감 </span>10:00</li>
+                <li>11:15</li>
+                <li class="is-picked"><span class="sr-only">선택됨 </span>14:00</li>
+                <li>15:15</li>
+                <li class="is-closed"><span class="sr-only">마감 </span>16:30</li>
+                <li>17:45</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="feature">
+            <svg class="feature-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h24v17H15l-6 5v-5H4z"/><path d="M10 14.5l4 4 8-8"/></svg>
+            <h3>단계별 자동 알림톡과 방문 확정 체크</h3>
+            <p>예약 완료, 방문 하루 전 일정 확인, 방문 2시간 전 위치·주차 안내(Growth 이상)까지 고객 동선에 맞춰 알림톡이 자동 발송됩니다.</p>
+            <ol class="mini-steps">
+              <li>예약 완료</li>
+              <li>하루 전</li>
+              <li>2시간 전 <span>Growth 이상</span></li>
+            </ol>
+          </article>
+
+          <article class="feature">
+            <svg class="feature-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 4h14l6 6v18H6z"/><path d="M19 4v7h7M11 17h10M11 22h6"/></svg>
+            <h3>예약금 안내 및 고객 메모 히스토리</h3>
+            <p>노쇼 방지를 위한 예약금 입금 계좌·기한 자동 안내와 고객별 지난 시술·수강 메모를 한 화면에서 관리합니다.</p>
+            <dl class="mini-memo">
+              <div><dt>예약금</dt><dd>2시간 안에 입금 안내</dd></div>
+              <div><dt>지난 메모</dt><dd>앞머리 짧지 않게, 두피 예민</dd></div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- [메인] 업종별 활용 탭 -->
+    <section class="section section-cool" id="use-cases">
+      <div class="container">
+        <h2 class="section-title">업종마다 다른 예약 규칙, 매장에 맞춰 정합니다</h2>
+        <div class="industry-tabs" role="tablist" aria-label="업종 선택">
+          <button type="button" class="industry-tab" id="case-tab-1" role="tab" aria-controls="case-panel-1" aria-selected="true">헤어·뷰티 살롱</button>
+          <button type="button" class="industry-tab" id="case-tab-2" role="tab" aria-controls="case-panel-2" aria-selected="false" tabindex="-1">원데이 클래스·공방</button>
+          <button type="button" class="industry-tab" id="case-tab-3" role="tab" aria-controls="case-panel-3" aria-selected="false" tabindex="-1">필라테스·PT 스튜디오</button>
+        </div>
+
+        <div class="case-panel" id="case-panel-1" role="tabpanel" aria-labelledby="case-tab-1">
+          <div class="case-photo">
+            <img src="images/space-salon.jpg" width="1280" height="960" alt="햇빛이 드는 1인 미용실. 아치형 거울 앞에 크림색 의자가 하나 놓여 있다." loading="lazy">
+            <div class="case-card">
+              <strong>시술별 소요 시간 자동 블로킹</strong>
+              <span>커트 60분 / 열펌 150분 · 디자이너별 동시 예약 차단</span>
+            </div>
+          </div>
+          <div class="case-text">
+            <h3>시술 시간이 제각각인 1인 미용실·네일샵</h3>
+            <ul class="check-list">
+              <li>메뉴마다 다른 시술 시간과 정리 시간 15분을 자동 반영해 겹침 예약 방지</li>
+              <li>디자이너별 휴무일·점심시간 개별 설정</li>
+              <li>고객별 이전 염색약 호수·시술 이력 간단 메모</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="case-panel" id="case-panel-2" role="tabpanel" aria-labelledby="case-tab-2" hidden>
+          <div class="case-photo">
+            <img src="images/space-craft.jpg" width="1280" height="960" alt="긴 나무 작업대 위에 도자기와 물레, 조각 도구가 놓인 공방." loading="lazy">
+            <div class="case-card">
+              <strong>타임별 정원 마감 &amp; 준비물 안내</strong>
+              <span>토요일 14:00 물레 클래스 · 정원 6명 중 잔여 2석</span>
+            </div>
+          </div>
+          <div class="case-text">
+            <h3>회차별 정원과 준비물 안내가 중요한 공방</h3>
+            <ul class="check-list">
+              <li>시간대별 최대 수강 인원(1~12명) 설정 및 정원 달성 시 자동 마감</li>
+              <li>예약 확정 알림톡에 공방 오시는 길·주차·앞치마 제공 안내 자동 첨부</li>
+              <li>동반 인원 추가 선택 옵션 지원</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="case-panel" id="case-panel-3" role="tabpanel" aria-labelledby="case-tab-3" hidden>
+          <div class="case-photo">
+            <img src="images/space-pilates.jpg" width="1280" height="960" alt="큰 창으로 빛이 들어오는 필라테스 스튜디오. 나무 리포머 기구가 놓여 있다." loading="lazy">
+            <div class="case-card">
+              <strong>수강권 잔여 회차 &amp; 변경 마감 관리</strong>
+              <span>1:1 기구 필라테스 · 잔여 7회 / 수업 3시간 전 변경 마감</span>
+            </div>
+          </div>
+          <div class="case-text">
+            <h3>변경 마감 시간과 회차 관리가 필수인 레슨 스튜디오</h3>
+            <ul class="check-list">
+              <li>수업 시작 3시간 전 이후에는 고객 임의 취소 제한 규칙 설정</li>
+              <li>출석 완료 시 수강권 잔여 회차 차감 알림 발송</li>
+              <li>강사별 개인 레슨·소그룹 수업 캘린더 통합 조회</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- [메인] 도입 절차 -->
+    <section class="section" id="process">
+      <div class="container process-inner">
+        <h2 class="section-title">가입부터 첫 예약까지 세 단계면 됩니다</h2>
+        <ol class="process-list">
+          <li>
+            <span class="process-number" aria-hidden="true">1</span>
+            <div><h3>매장 정보 등록 (5분)</h3><p>상호명, 영업시간, 예약 받을 시술·수업 메뉴를 입력합니다.</p></div>
+          </li>
+          <li>
+            <span class="process-number" aria-hidden="true">2</span>
+            <div><h3>알림톡 발신 프로필 연결</h3><p>매장 카카오톡 채널을 연결하거나 온닷 공용 알림 채널로 즉시 시작합니다.</p></div>
+          </li>
+          <li>
+            <span class="process-number" aria-hidden="true">3</span>
+            <div><h3>예약 링크 공유 즉시 운영</h3><p>생성된 예약 주소를 인스타그램 프로필, 네이버 플레이스, 문자 안내에 붙여 넣으면 바로 예약 접수가 시작됩니다.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- [메인] 하단 안내 배너 -->
+    <section class="cta-band">
+      <div class="container cta-inner">
+        <h2>월 50건까지는 카드 등록 없이 무료로 써 볼 수 있습니다</h2>
+        <div class="cta-buttons">
+          <a class="btn btn-white" href="pricing.html">요금제 자세히 보기</a>
+          <a class="btn btn-line-white" href="contact.html">도입 상담 남기기</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- [공통] 푸터 -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="logo">
+            <svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#2563EB"/><path d="M7.5 14.5l4.2 4.2 7.3-8" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="21" cy="20" r="2" fill="#fff"/></svg>
+            ONDOT
+          </p>
+          <p>ONDOT(온닷), 소규모 예약제 매장을 위한 간편 예약·알림톡 솔루션</p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="index.html">서비스 소개</a></li>
+          <li><a href="pricing.html">요금 안내</a></li>
+          <li><a href="support.html">고객지원</a></li>
+          <li><a href="contact.html">무료 도입 상담</a></li>
+          <li><a href="guide.html">공통 UI·퍼블리싱 가이드</a></li>
+        </ul>
+      </div>
+
+      <!-- 가상 프로젝트 고지와 작업 구분 -->
+      <div class="credit-box">
+        <p>온닷(ONDOT)은 포트폴리오를 위해 기획·제작한 가상 B2B SaaS 브랜드입니다. 요금제 및 상담 신청 기능은 화면 시연용이며 실제 결제나 서버 저장이 이루어지지 않습니다.</p>
+        <dl class="credit-list">
+          <div><dt>AI 활용</dt><dd>서비스 기획·문구 초안 및 공간 원천 이미지 3종 생성: Gemini / 다중 페이지 HTML·CSS·JS 초안: Claude Code</dd></div>
+          <div><dt>직접 작업</dt><dd>코드 검토, 주석 정리, GitHub Pages 배포</dd></div>
+        </dl>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
